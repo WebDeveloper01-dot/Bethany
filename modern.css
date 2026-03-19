@@ -1,0 +1,215 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.hero-img {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+}
+
+/* About */
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 4rem 2rem;
+}
+
+.about img {
+    flex: 1 1 400px;
+    width: 100%;
+    border-radius: 12px;
+    margin-right: 2rem;
+}
+
+.about-text {
+    flex: 2 1 400px;
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.about-text p {
+    font-size: 1rem;
+}
+
+/* Menu */
+.menu {
+    padding: 4rem 2rem;
+    background: #f9f4ef;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.menu-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.menu-items img {
+    width: 300px;
+    border-radius: 12px;
+}
+
+/* Testimonials */
+.testimonials {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.testimonials img {
+    width: 400px;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+.testimonials p {
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+/* Gallery */
+.gallery {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.gallery img {
+    width: 80%;
+    border-radius: 12px;
+}
+
+/* Contact */
+.contact {
+    padding: 4rem 2rem;
+    text-align: center;
+    background: #f4f1ed;
+}
+
+.contact h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.contact img {
+    width: 50%;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+.contact p {
+    margin-bottom: 0.5rem;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+footer .footer-logo {
+    width: 100px;
+    margin-bottom: 1rem;
+}
+
+footer .social a {
+    color: #fff;
+    margin: 0 0.5rem;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .about {
+        flex-direction: column;
+    }
+    .about img {
+        margin-right: 0;
+        margin-bottom: 2rem;
+    }
+    .menu-items img {
+        width: 45%;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+    .menu-items img {
+        width: 80%;
+    }
+    .testimonials img {
+        width: 80%;
+    }
+    .gallery img {
+        width: 100%;
+    }
+    .contact img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-text h1 {
+        font-size: 1.5rem;
+    }
+    .hero-text p {
+        font-size: 1rem;
+    }
+}
+
